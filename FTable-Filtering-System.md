@@ -13,13 +13,21 @@ However the filtering system is designed in a way that one can create his own Cu
 
 The filter must implement FFilterBase
 To check if Front End 'frontend' is passed (subject to change)
+```
   @Input() public source: string;
+```
 Other data that might be required by the filter
+```
   @Input() public otherData: any;
+```
 Column name the filter is to be applied on
+```
   @Input() public columnName: string;
+```
 This is the emitter that will send the event for the filter to be applied
+```
   @Output() filter: EventEmitter<any> = new EventEmitter<any>();
+```
 
 
 The filter must always fire an event to be applied.
