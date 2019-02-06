@@ -1,7 +1,7 @@
 
 Add  "ftable": "^x.x.xx" to your package.json
 
-npm install
+`npm install`
 
 Import FTables in your app.module.ts or inside the module that will make use of FTable
 
