@@ -35,7 +35,7 @@ Other data that might be required by the filter
 ```
 For instance checkbox filter requires an array of strings
 ```
-otherData = ['Enabled','Disabled']
+  otherData = ['Enabled','Disabled']
 ```
 
 Column name the filter is to be applied on
