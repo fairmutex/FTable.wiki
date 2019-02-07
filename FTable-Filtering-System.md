@@ -1,4 +1,17 @@
-FTable comes with default filters 
+### Usage
+'''
+<ft-ffilter 
+   [source]='"frontend"' 
+   [filterType]='filters[index]' 
+   [columnName]='column.name' 
+   [otherData]='column.filterData' 
+   [debounce]='500' 
+   (filter)='filter($event)'>
+</ft-ffilter>  
+'''
+
+
+### FTable comes with default filters 
 
 * string
 * number
@@ -20,6 +33,11 @@ Other data that might be required by the filter
 ```
   @Input() public otherData: any;
 ```
+For instance checkbox filter requires an array of strings
+```
+otherData = ['Enabled','Disabled']
+```
+
 Column name the filter is to be applied on
 ```
   @Input() public columnName: string;
@@ -96,3 +114,4 @@ Since Filters are dynamically loaded, Custom filters must be in the entryCompone
     EmailFFilterComponent
   ]
 ```
+
