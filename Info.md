@@ -1,4 +1,4 @@
-Numbers to make sense of the data displayed, filtered and total rows.
+Numbers to better understand and keep track of the data displayed, filtered and total rows.
 ```
 <ft-finfo 
    [itemsPerPage]="table.pageSizes[table.pageSizeIndex]" 
