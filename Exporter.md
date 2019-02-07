@@ -8,6 +8,7 @@ The exporter comes with several exporting methods
 
 
 Usage
+
 '''
 <ft-fexporter [data]="table.result.page"></ft-fexporter>
 '''
