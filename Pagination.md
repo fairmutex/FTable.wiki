@@ -1,5 +1,6 @@
 Pagination system to navigate the data
 
+```
 <ft-fpaginate 
    [itemsPerPage]="table.pageSizes[table.pageSizeIndex]" 
    [totalItems]="table.result?.totalRows"  
@@ -7,3 +8,4 @@ Pagination system to navigate the data
    [totalItemsAfterFilters]='table.result?.totalRowsAfterModifications' 
    (PagingChange)="onPagingChange($event)">
 </ft-fpaginate>
+```
