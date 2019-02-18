@@ -18,7 +18,7 @@
 * checkbox
 * date
 
-However the filtering system is designed in a way that one can create his own Custom filter and inject it in the library on the fly. This is demonstrated in the [Sample](https://github.com/fairmutex/FTable-sample)
+However the filtering system is designed in a way that one can create Custom filter and inject it in the library on the fly. This is demonstrated in the [Sample](https://github.com/fairmutex/FTable-sample)
 
 ## Creating a custom filter
 
